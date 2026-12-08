@@ -2005,3 +2005,21 @@ body {
         max-width: 550px !important;
     }
 }
+
+/* RESTAURAR O BOTÃO BRANCO DA EVOLUA */
+.closing-copy a.btn.light {
+    background: #FFFFFF !important;
+    color: #0068a9 !important;
+    border: 1px solid #FFFFFF;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 22px 42px !important;
+    min-height: 68px;
+    min-width: 280px;
+    border-radius: 50px !important;
+    font-size: 19px !important;
+    font-weight: 700;
+    margin-top: 35px !important;
+    box-sizing: border-box;
+}
