@@ -2040,3 +2040,22 @@ body {
         margin: 30px 0 0;
     }
 }
+
+/* AUMENTAR A MULHER COM A BOLA AMARELA NO CELULAR */
+@media (max-width: 760px) {
+    .client-section .section-grid .mulher {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        overflow: visible;
+    }
+
+    .client-section .section-grid .mulher img {
+        display: block;
+        width: 115vw;
+        max-width: none;
+        height: auto;
+        object-fit: contain;
+        flex: none;
+    }
+}
