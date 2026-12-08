@@ -2027,8 +2027,9 @@ body {
 /* CORREÇÃO DA IMAGEM DO BINHO.AI NO CELULAR */
 @media (max-width: 768px) {
     .platform .platform-shot {
-        width: 100%;
-        max-width: 570px;
+        display: block;
+        width: min(92vw, 570px);
+        max-width: none;
         height: auto !important;
         aspect-ratio: auto;
         object-fit: contain;
